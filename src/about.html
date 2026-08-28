@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+  <link rel="stylesheet" href="./assets/css/output.css" />
+</head>
+
+<body>
+  <!-- header -->
+  <header class="bg-[#001051] h-fit sticky top-0 z-70 py-5" id="head">
+    <div id="top-bar" class="lg:max-w-281 mx-auto p-4 flex items-center justify-between">
+      <a class="capitalize text-white cursor-pointer border-b-2 hover:text-[#545970] hover:border-none transition duration-1000 lg:text-[0.7em] sm:text_[0.4em]"
+        href="#">reclamation</a>
+
+      <div class="min-[640px]: hidden min-[1024px]:flex items-center flex-row gap-2">
+        <img src="./assets/images/en.svg"
+          class="w-5 md:w-5 brightness-50 hover:brightness-100 hover:scale-y-105 transition duration-1000 cursor-pointer"
+          alt="photo" />
+        <img src="./assets/images/fr.svg"
+          class="w-5 md:w-5 brightness-50 hover:brightness-100 hover:scale-y-105 transition duration-1000 cursor-pointer"
+          alt="photo" />
+        <p class="lg:text-[0.7em] text-white">Suivez-nous:</p>
+        <div class="text-white *:hover:text-[#545970] transition duration-1000 cursor-pointer">
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-linkedin"></i>
+          <i class="fa-brands fa-square-instagram"></i>
+          <i class="fa-brands fa-youtube"></i>
+          <i class="fa-brands fa-tiktok"></i>
+          <i class="fa-brands fa-whatsapp"></i>
+        </div>
+      </div>
+    </div>
+    <!-- deuxieme header -->
+    <div id="main-nav" class="flex items-center justify-between lg:max-w-281 mx-auto flex-row ">
+      <div>
+        <img src="./assets/images/logo-blanc.png" class="w-24 sm:w-32 lg:w-38" alt="logo" />
+      </div>
+
+      <div>
+        <nav>
+          <ul
+            class="min-[1024px]: capitalize text-white cursor-pointer text-[0.8em] flex items-center gap-5 *:hover:text-[#00AD00] *:transition-colors *:duration-1000">
+            <li class="hidden lg:block underline hover:no-underline"><a class="active_link hover:text-[#00AD00] " href="./about.html">acceuil</a></li>
+            <!-- A propos -->
+            <div class="relative group/apropos hidden lg:inline-block">
+              <a href=""
+                class="flex items-center gap-1 text-white hover:text-[#00AD00] transition-colors duration-1000 underline hover:no-underline">
+                à propos
+                <img class="w-3 invert" src="./assets/images/img5.svg" alt="photo">
+              </a>
+
+              <!-- 1er niveau -->
+              <div class="absolute left-0 top-full hidden group-hover/apropos:block bg-[#009500] text-white z-50">
+
+                <a href="./notre histoire.html"
+                  class="block px-4 py-3 text-sm transition-colors hover:bg-red-500 duration-500 w-56 border-b border-white/20 underline hover:no-underline">
+                  Notre histoire
+                </a>
+
+                <!-- Top management avec son propre groupe -->
+                <div class="relative group/topmgt underline hover:no-underline">
+                  <a href="#"
+                    class="flex items-center justify-between px-4 py-3 text-sm transition-colors hover:bg-red-500 duration-500 w-56 underline hover:no-underline">
+                    Top management
+                    <img class="w-3 invert" src="./assets/images/img5.svg" alt="photo">
+                  </a>
+
+                  <!-- 2e niveau : apparaît à droite -->
+                  <div class="absolute left-full top-0 hidden group-hover/topmgt:block bg-[#009500] text-white z-50 underline hover:no-underline">
+                    <a href="./conseil d'administration.html"
+                      class="block px-4 py-3 text-sm transition-colors hover:bg-red-500 duration-500 w-56 border-b border-white/20 underline hover:no-underline">
+                      Conseil d'administration
+                    </a>
+                    <a href="./comite de direction.html"
+                      class="block px-4 py-3 text-sm transition-colors hover:bg-red-500 duration-500 w-56 ">
+                      Comité de direction
+                    </a>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- produits & services -->
+            <div class="relative group hidden lg:inline-block underline hover:no-underline">
+              <a href=""
+                class="flex items-center gap-1 text-white hover:text-[#00AD00] transition-colors duration-1000">
+                produits & services
+                <img class="w-3 invert" src="./assets/images/img5.svg" alt="photo">
+
+              </a>
+
+              <div class="absolute left-0 top-full hidden group-hover:block bg-[#009500] text-white z-50 underline hover:no-underline">
+                <a href="./particuliers.html"
+                  class="block px-4 py-3 text-sm transition-colors hover:bg-red-500 duration-500 w-56">
+                  Particuliers
+                </a>
+                <hr class="border-white/20" />
+                <a href="./entreprise.html"
+                  class="block px-4 py-3 text-sm transition-colors hover:bg-red-500 duration-500 w-56">
+                  Entreprises
+                </a>
+                <hr class="border-white/20" />
+                <a href="./entreptise et institutionnel.html"
+                  class="block px-4 py-3 text-sm transition-colors hover:bg-red-500 duration-500 w-56">
+                  Entreprises & institutionnels
+                </a>
+              </div>
+            </div>
+
+            <!--Carriere  -->
+            <div class="relative group inline-block underline hover:no-underline">
+              <a href=""
+                class="hidden lg:block items-center gap-1 text-white hover:text-green-600 transition duration-1000">
+                Carrières
+
+              </a>
+
+              <div class="absolute left-0 top-full hidden group-hover:block bg-[#009500] text-white z-50">
+                <a href="./candidatu spontane.html"
+                  class="block px-4 py-2 transition-colors hover:bg-red-500 duration-500 w-65 h-20">Candidature
+                  spontanée pour nous <br />
+                  Rejoindre</a>
+
+                <hr />
+                <a href="./offres d'emploi.html"
+                  class="block px-4 py-2 transition-colors hover:bg-red-500 duration-500 w-65">Offres
+                  d'emploi</a>
+              </div>
+            </div>
+            <li class="hidden lg:block underline hover:no-underline"><a href="./actualiter.html">actualites</a></li>
+            <li class="hidden lg:block underline hover:no-underline"><a href="./contact.html">contacts</a></li>
+            <li class="hidden lg:block underline hover:no-underline"><a href="./documentation.html">documentation</a></li>
+
+            <!-- Icône loupe avec dropdown -->
+            <li class="relative p-6 lg:p-0">
+              <i class="fa-solid fa-magnifying-glass text-white cursor-pointer  hover:text-green-600 transition duration-1000"
+                onclick="toggleSearch()" id="search-icon"></i>
+
+              <!-- Dropdown -->
+              <div id="search-dropdown"
+                class="hidden absolute right-16 top-full mt-2 bg-[#009500] z-50 min-w-50 rounded-b-md shadow-lg underline hover:no-underline">
+                <a href="./about.html"
+                  class="block px-4 py-3 text-white text-sm border-b border-white/20 hover:bg-white/15 transition-colors">Accueil</a>
+                <a href="#"
+                  class="block px-4 py-3 text-white text-sm border-b border-white/20 hover:bg-white/15 transition-colors">À
+                  propos</a>
+                <a href="#"
+                  class="block px-4 py-3 text-white text-sm border-b border-white/20 hover:bg-white/15 transition-colors">Produits
+                  & services</a>
+                <a href="#"
+                  class="block px-4 py-3 text-white text-sm border-b border-white/20 hover:bg-white/15 transition-colors">Carrières</a>
+                <a href="./actualiter.html"
+                  class="block px-4 py-3 text-white text-sm border-b border-white/20 hover:bg-white/15 transition-colors">Actualités</a>
+                <a href="./contact.html"
+                  class="block px-4 py-3 text-white text-sm border-b border-white/20 hover:bg-white/15 transition-colors">Contacts</a>
+                <a href="./documentation.html"
+                  class="block px-4 py-3 text-white text-sm hover:bg-white/15 transition-colors underline hover:no-underline">Documentation</a>
+              </div>
+            </li>
+
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!--premiere setion -->
+  <section class="relative overflow-hidden">
+    <div id="track" class="flex transition-transform duration-500 h-full">
+      <img src="./assets/images/Digital-AFG-Bank-01-scaled.jpg.jpeg" class="object-cover w-full h-full shrink-0"
+        alt="photo" />
+      <img src="./assets/images/photo1.jpeg" class="object-cover w-full h-full shrink-0" alt="photo" />
+      <img src="./assets/images/photo2.jpeg" class="object-cover w-full h-full shrink-0" alt="photo" />
+      <img src="./assets/images/photo3.png" class="object-cover w-full h-full shrink-0" alt="photo" />
+      <img src="./assets/images/photo4.jpeg" class="object-cover w-full h-full shrink-0" alt="photo" />
+    </div>
+
+    <i id="prev"
+      class="fa-solid fa-chevron-left absolute left-5 top-1/3 -translate-y-1/2 text-white p-3 cursor-pointer"></i>
+
+    <i id="next"
+      class="fa-solid fa-chevron-right absolute right-5 top-1/3 -translate-y-1/2 text-white p-3 cursor-pointer"></i>
+  </section>
+
+  <!-- deuxieme section -->
+
+  <section class="h-auto mt-4 md:mt-10 md:h-[200vh] lg:h-[240vh] overflow-hidden">
+    <div class="lg:max-w-281 mx-auto">
+      <div>
+        <div class="grid mx-5 md:grid-cols-2 gap-5 mb-10">
+
+          <div>
+            <div data-aos="fade-up"
+              class="card1 h-50 rounded-2xl cursor-pointer text-white text-3xl capitalize font-bold flex items-center pl-10 pt-15">
+              particuliers
+            </div>
+          </div>
+
+          <div data-aos="fade-up"
+            class="card2 h-50 rounded-2xl cursor-pointer text-white text-3xl capitalize font-bold flex items-center pl-10 pt-15">
+            professionnels, entreprises, <br />
+            institutions
+          </div>
+        </div>
+
+        <div class="flex items-center justify-center mb-10 md:mb-20">
+          <div
+            class="bg-red-600 w-[90%] p-2 md:w-[40%] md:p-7 rounded-[0.5em] flex items-center justify-center gap-10 text-white md:text-[1.2em] tracking-wide cursor-pointer">
+            <i class="fa-brands fa-blogger-b text-2xl"></i>
+            <p>Mettez a jour votre Profil Client</p>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2">
+          <div>
+            <img src="./assets/images/telephone.png" alt="photo" />
+          </div>
+          <!-- DEUIXIEME DIV -->
+          <div>
+            <div class="grid gap-4 px-5">
+              <h1 class="text-3xl text-[#021252] font-semibold">
+                Découvrez AFG e-Bank
+              </h1>
+              <p class="text-[0.8em] mb-4">
+                <span class="font-semibold text-[0.99em]">AFG e-Bank</span>
+                est notre plateforme de banque à distance qui vous permet de
+                consulter l’activité de vos comptes, d’effectuer des virements
+                et d’émettre diverses requêtes 24H/24 et 7J/7.
+              </p>
+            </div>
+
+            <div class="grid gap-4 px-5">
+              <h3 class="text-[1.4em] font-medium">Avantages</h3>
+
+              <p class="text-[0.8em] leading-6 text-justify">
+                <span class="text-[0.99em] font-semibold">Accessibilité 24/7</span>
+                – Gérez vos comptes à tous moment, où que vous soyez.
+                <span class="text-[0.99em] font-semibold">Fonctionnalités innovantes</span>
+                – Effectuez vos virements bancaires en direction de toutes les
+                banques de la zone CEMAC et paiements en masse (salariés et
+                fournisseurs) sans vous déplacer en agence. <br />
+                <span class="text-[0.99em] font-semibold">Sécurité renforcée</span>
+                – Connectez-vous à votre espace en ligne grâce à un mot de
+                passe ou empreinte digitale et recevez des alertes et
+                notifications en temps réel. <br />
+                <span class="text-[0.99em] font-semibold">Facilité d’utilisation</span>
+                – Naviguez dans une interface intuitive, conçue pour vous
+                offrir une expérience fluide, rapide et sécurisée. <br />
+                <span class="text-[0.99em] font-semibold">Autonomie</span> –
+                Consultation de solde, virements, suivi d’encours et crédits,
+                téléchargement de RIB et relevé bancaire périodique,… tout est
+                à portée de main.
+              </p>
+            </div>
+
+            <div class="grid gap-4 px-5">
+              <h3 class="text-2xl font-medium">Modalités de souscription</h3>
+
+              <p class="text-[0.8em] mb-8">
+                Être titulaire d’un compte chez AFG Bank Cameroun et souscrire
+                en agence
+              </p>
+            </div>
+
+            <div class="flex gap-6 cursor-pointer px-5">
+              <img src="./assets/images/Logo1.jpg.jpeg" class="w-[45%] md:w-[27%] object-cover" alt="photo" />
+              <img src="./assets/images/Telecharger-maintenant-Apple.png" class="w-[45%] md:w-[27%] object-cover"
+                alt="photo" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TROISIEME DIV -->
+
+      <div>
+        <h3 class="text-2xl pt-10 pb-5 md:text-3xl text-[#001051] font-semibold text-center md:pt-20 md:pb-10">
+          Centre de Relation Client
+        </h3>
+
+        <div class="grid md:grid-cols-2 gap-5 px-5">
+          <div class="image1 md:h-[30vh] rounded-3xl flex flex-col justify-center pl-10 gap-4 pt-20">
+            <h3 class="text-white text-3xl capitalize font-semibold">
+              devenir client
+            </h3>
+            <p class="text-[#F5F6F8]">
+              voulez-vous entrer en contact avec un sevice client?
+            </p>
+          </div>
+
+          <div class="image2 md:h-[30vh] rounded-3xl flex flex-col justify-center pl-10 gap-4 pt-20">
+            <h3 class="text-white text-3xl capitalize font-semibold">
+              nous contacter
+            </h3>
+            <p class="text-[#F5F6F8]">voulez-vous faire une reclamation?</p>
+          </div>
+
+          <div class="image3 md:h-[30vh] rounded-3xl flex flex-col justify-center pl-10 gap-4 pt-20">
+            <h3 class="text-white text-3xl capitalize font-semibold">
+              demander un credit?
+            </h3>
+            <p class="text-[#F5F6F8]">
+              voulez-vous entrer en contact avec un conseiller client?
+            </p>
+          </div>
+
+          <div class="image4 md:h-[30vh] rounded-3xl flex flex-col justify-center pl-10 gap-4 pt-20">
+            <h3 class="text-white text-3xl capitalize font-semibold">
+              nos tarifs
+            </h3>
+            <p class="text-[#FDFDFE]">condition de banque</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- END DIV -->
+
+      <div class="flex-col  md:flex md:flex-row md:pt-15 max-sm:justify-center max-sm:flex justify-between">
+        <p class="text-center pt-2 text-[2em] md:text-4xl md:pt-0 text-[#001051] font-semibold">A la Une</p>
+        <button type="button"
+          class="uppercase bg-[#00AD00] rounded-2xl text-[0.7em] pt-2 pb-2 px-6 m-auto md:m-0 text-[#FFFFFF] cursor-pointer">
+          voir toute l'actualite
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- troisieme section -->
+  <section class="mt-1 h-[80vh] bg-[#F5F5F5] max-sm:h-auto max-sm:mb-50 max-lg:mb-300">
+    <div class="lg:max-w-281 mx-auto">
+      <div class="grid grid-cols-3 pt-3 gap-8 px-5 max-sm:grid max-lg:grid-cols-1">
+
+        <div class="h-[60vh] bg-white rounded-2xl cursor-pointer shadow-lg">
+          <div class="flex items-center justify-center pt-4 brightness-75">
+            <img src="./assets/images/whasap1.jpeg" class="w-[92%] h-[30vh] object-cover" alt="photo" />
+          </div>
+
+          <div class="flex items-center">
+            <p class="text-[#051554] text-[1.2em] font-medium p-[10%] leading-6 inline-block relative">
+              AFG Bank Cameroun engagée aux côtés de la Fondation Atlantic
+              Group
+              <span class="absolute left-4 -bottom-4 w-[91%] h-px bg-green-600 text-[0.6em] pl-4"><span
+                  class="block pt-1 text-[#4B5684] font-medium text-[1em]">avril 30, 2026</span></span>
+            </p>
+          </div>
+        </div>
+
+        <div class="h-[60vh] bg-white rounded-2xl cursor-pointer shadow-lg">
+          <div class="flex items-center justify-center pt-4 brightness-75">
+            <img src="./assets/images/whatsap2.jpeg" class="w-[92%] h-[30vh] object-cover" alt="photo" />
+          </div>
+
+          <div class="flex items-center">
+            <p class="text-[#051554] text-[1.2em] font-medium p-[10%] leading-6 inline-block relative">
+              Il y'a un an, Banque Atlantique Cameroun devenait AFG Bank
+              Cameroun.
+              <span class="absolute left-4 bottom-2 w-[91%] h-px bg-green-600 text-[0.6em] pl-4"><span
+                  class="block pt-1 text-[#4B5684] font-medium text-[1em]">mars 3, 2026</span></span>
+            </p>
+          </div>
+        </div>
+
+        <div class="h-[60vh] bg-white rounded-2xl cursor-pointer shadow-lg">
+          <div class="flex items-center justify-center pt-4 brightness-75">
+            <img src="./assets/images/whatsap3.jpeg" class="w-[92%] h-[30vh] object-cover" alt="photo" />
+          </div>
+
+          <div class="flex items-center">
+            <p class="text-[#051554] text-[1.2em] font-medium p-[10%] leading-6 inline-block relative">
+              Direction de l'Audit Interne -AFG Bank Cameroun à l'honneur
+              <span class="absolute left-4 -bottom-4 w-[91%] h-px bg-green-600 text-[0.6em] pl-4"><span
+                  class="block pt-1 text-[#4B5684] font-medium text-[1em]">fevrier 25, 2026</span></span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+
+  <!-- ****************footer************** -->
+
+
+  <footer class="bg-[#001051] relative z-10">
+    <div class="footer h-fit  pb-5">
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 pt-65 p-15 gap-5">
+        <div class="">
+          <h2 class="text-3xl text-white ">Nous contacter</h2>
+          <hr class="text-white w-15 py-3">
+          <ul class="text-white">
+            <li>Siège social: 1112 Boulevard de la Liberté - Akwa Douala, Cameroun</li>
+            <li>Douala, Cameroun</li>
+            <li> B.P: 2933</li>
+            <li>Tél: (+237) 8086</li>
+            <li>Tél: (+237) 8086 (WhatsApp)</li>
+
+            <li>Email: customer.care@afgbank.cm</li>
+          </ul>
+        </div>
+        <div class="">
+          <h2 class="text-3xl text-white ">Produits & Services</h2>
+          <hr class="text-white w-15  py-3">
+          <ol class="text-white grid gap-3">
+            <li class="hover:text-green-600 underline hover:no-underline"><a href="./particuliers.html">Particulier</a></li>
+            <li class="hover:text-green-600 underline hover:no-underline"><a href="./entreprise.html">Entreprises</a></li>
+            <li class="hover:text-green-600 underline hover:no-underline"><a href="./entreptise et institutionnel.html">Entreprises & Industialisation</a></li>
+          </ol>
+        </div>
+        <div class="">
+          <h2 class="text-3xl text-white "><a href="">Liens utiles</a></h2>
+          <hr class="text-white w-15 py-3">
+          <ol class="text-white grid gap-3">
+            <li class="hover:text-green-600 underline hover:no-underline"><a href="">Devenir client</a></li>
+            <li class="hover:text-green-600 underline hover:no-underline"><a href="./candidatu spontane.html">Candidature Spontaner pour devenir client</a></li>
+          </ol>
+        </div>
+        <div class="">
+          <h2 class="text-3xl text-white "><a href="">Nous suivre</a></h2>
+          <hr class="text-white w-15 py-3">
+          <div class="gap-2 flex underline cursor-pointer">
+            <i class="fa-brands fa-tiktok  text-white text-2xl underline"></i>
+            <i class="fa-brands fa-whatsapp text-white text-2xl underline"></i>
+            <i class="fa-brands fa-youtube text-white text-2xl underline"></i>
+            <i class="fa-brands fa-instagram text-white text-2xl underline"></i>
+            <i class="fa-brands fa-twitter text-white text-2xl underline"></i>
+            <i class="fa-brands fa-facebook text-white text-2xl underline"></i>
+            <i class="fa-brands fa-linkedin text-white text-2xl underline"></i>
+          </div>
+        </div>
+      </div>
+
+      <hr class="w-9/10 m-auto text-white">
+      <div class="">
+        <p class="text-white text-center">Copyright © 2023 AFG Bank Cameroun. All rights reserved.</p>
+      </div>
+    </div>
+
+    <div
+       class="form lg:h-60 max-sm:w-9/10 h-fit w-9/10 p-5 Footer absolute z-20 -top-30 left-20 max-lg:left-10 max-sm:left-5 rounded-2xl grid justify-center items-center lg:grid-cols-2 gap-5 max-sm:-top-45 ">
+
+
+      <div class=" gap-3 lg:flex lg:items-center  md:flex max-md:grid ">
+        <div class=" max-sm:flex max-sm:justify-center md:flex md:items-center ">
+          <i class="fa-regular fa-envelope text-white text-4xl "></i>
+        </div>
+        <div class="grid gap-2 md:gap-1">
+          <p class="text-white max-lg:text-center   font-bold text-2xl">Inscrivez-vous a la newsletter !</p>
+          <p class="text-white max-lg:text-center  text-xl">Vous acceptez de recevoir les communications de AFG Bank
+            Cameroun</p>
+        </div>
+      </div>
+      <div class="grid gap-2 justify-center">
+        <input type="email" placeholder="Email" name="Email" id="Email"
+          class="bg-white  rounded-4xl h-12  w-120 max-sm:w-70 outline-none placeholder:text-center text-center">
+        <button type="button"
+          class="bg-red-500 hover:bg-[#001051] text-white rounded-4xl h-13 w-6/10 block justify-self-center  ">S'INSCRIRE</button>
+      </div>
+    </div>
+  </footer>
+  <script src="./assets/js/index.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+
+</html>

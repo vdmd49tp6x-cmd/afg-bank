@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+</head>
+
+<body>
+
+    <!-- header -->
+    <header class="bg-[#001051] h-38 sticky top-0 z-70">
+        <div id="top-bar" class="lg:max-w-281 mx-auto p-4 flex items-center justify-between">
+            <a class="capitalize text-white cursor-pointer border-b-2 hover:text-[#545970] hover:border-none transition duration-1000 lg:text-[0.7em] sm:text_[0.4em]"
+                href="#">reclamation</a>
+
+            <div class="min-[640px]: hidden min-[1024px]:flex items-center flex-row gap-2">
+                <img src="./assets/images/en.svg"
+                    class="w-5 md:w-5 brightness-50 hover:brightness-100 hover:scale-y-105 transition duration-1000 cursor-pointer"
+                    alt="photo" />
+                <img src="./assets/images/fr.svg"
+                    class="w-5 md:w-5 brightness-50 hover:brightness-100 hover:scale-y-105 transition duration-1000 cursor-pointer"
+                    alt="photo" />
+                <p class="lg:text-[0.7em] text-white">Suivez-nous:</p>
+                <div class="text-white *:hover:text-[#545970] transition duration-1000 cursor-pointer">
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-linkedin"></i>
+                    <i class="fa-brands fa-square-instagram"></i>
+                    <i class="fa-brands fa-youtube"></i>
+                    <i class="fa-brands fa-tiktok"></i>
+                    <i class="fa-brands fa-whatsapp"></i>
+                </div>
+            </div>
+        </div>
+        <!-- deuxieme header -->
+        <div id="main-nav" class="flex items-center justify-between lg:max-w-281 mx-auto flex-row ">
+            <div>
+                <img src="./assets/images/logo-blanc.png" class="w-24 sm:w-32 lg:w-38" alt="logo" />
+            </div>
+
+            <div>
+                <nav>
+                    <ul
+                        class="min-[1024px]: capitalize text-white cursor-pointer text-[0.8em] flex items-center gap-5 *:hover:text-[#00AD00] *:transition-colors *:duration-1000">
+                        <li class="hidden lg:block underline hover:no-underline"><a
+                                class="active_link hover:text-[#00AD00] " href="./about.html">acceuil</a></li>
+                        <!-- A propos -->
+                        <div class="relative group/apropos hidden lg:inline-block">
+                            <a href=""
+                                class="flex items-center gap-1 text-white hover:text-[#00AD00] transition-colors duration-1000 underline hover:no-underline">
+                                à propos
+                                <img class="w-3 invert" src="./assets/images/img5.svg" alt="photo">
+                            </a>
+
+                            <!-- 1er niveau -->
+                            <div
+                                class="absolute left-0 top-full hidden group-hover/apropos:block bg-[#009500] text-white z-50">
+
+                                <a href="./notre histoire.html"
+                                    class="block px-4 py-3 text-sm transition-colors hover:bg-red-500 duration-500 w-56 border-b border-white/20 underline hover:no-underline">
+                                    Notre histoire
+                                </a>
+
+                                <!-- Top management avec son propre groupe -->
+                                <div class="relative group/topmgt underline hover:no-underline">
+                                    <a href="#"
+                                        class="flex items-center justify-between px-4 py-3 text-sm transition-colors hover:bg-red-500 duration-500 w-56 underline hover:no-underline">
+                                        Top management
+                                        <img class="w-3 invert" src="./assets/images/img5.svg" alt="photo">
+                                    </a>
+
+                                    <!-- 2e niveau : apparaît à droite -->
+                                    <div
+                                        class="absolute left-full top-0 hidden group-hover/topmgt:block bg-[#009500] text-white z-50 underline hover:no-underline">
+                                        <a href="./conseil d'administration.html"
+                                            class="block px-4 py-3 text-sm transition-colors hover:bg-red-500 duration-500 w-56 border-b border-white/20 underline hover:no-underline">
+                                            Conseil d'administration
+                                        </a>
+                                        <a href="./comite de direction.html"
+                                            class="block px-4 py-3 text-sm transition-colors hover:bg-red-500 duration-500 w-56 ">
+                                            Comité de direction
+                                        </a>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- produits & services -->
+                        <div class="relative group hidden lg:inline-block underline hover:no-underline">
+                            <a href=""
+                                class="flex items-center gap-1 text-white hover:text-[#00AD00] transition-colors duration-1000">
+                                produits & services
+                                <img class="w-3 invert" src="./assets/images/img5.svg" alt="photo">
+
+                            </a>
+
+                            <div
+                                class="absolute left-0 top-full hidden group-hover:block bg-[#009500] text-white z-50 underline hover:no-underline">
+                                <a href="./particuliers.html"
+                                    class="block px-4 py-3 text-sm transition-colors hover:bg-red-500 duration-500 w-56">
+                                    Particuliers
+                                </a>
+                                <hr class="border-white/20" />
+                                <a href="./entreprise.html"
+                                    class="block px-4 py-3 text-sm transition-colors hover:bg-red-500 duration-500 w-56">
+                                    Entreprises
+                                </a>
+                                <hr class="border-white/20" />
+                                <a href="./entreptise et institutionnel.html"
+                                    class="block px-4 py-3 text-sm transition-colors hover:bg-red-500 duration-500 w-56">
+                                    Entreprises & institutionnels
+                                </a>
+                            </div>
+                        </div>
+
+                        <!--Carriere  -->
+                        <div class="relative group inline-block underline hover:no-underline">
+                            <a href=""
+                                class="hidden lg:block items-center gap-1 text-white hover:text-green-600 transition duration-1000">
+                                Carrières
+
+                            </a>
+
+                            <div class="absolute left-0 top-full hidden group-hover:block bg-[#009500] text-white z-50">
+                                <a href="./candidatu spontane.html"
+                                    class="block px-4 py-2 transition-colors hover:bg-red-500 duration-500 w-65 h-20">Candidature
+                                    spontanée pour nous <br />
+                                    Rejoindre</a>
+
+                                <hr />
+                                <a href="./offres d'emploi.html"
+                                    class="block px-4 py-2 transition-colors hover:bg-red-500 duration-500 w-65">Offres
+                                    d'emploi</a>
+                            </div>
+                        </div>
+                        <li class="hidden lg:block underline hover:no-underline"><a
+                                href="./actualiter.html">actualites</a></li>
+                        <li class="hidden lg:block underline hover:no-underline"><a href="./contact.html">contacts</a>
+                        </li>
+                        <li class="hidden lg:block underline hover:no-underline"><a
+                                href="./documentation.html">documentation</a></li>
+
+                        <!-- Icône loupe avec dropdown -->
+                        <li class="relative p-6 lg:p-0">
+                            <i class="fa-solid fa-magnifying-glass text-white cursor-pointer  hover:text-green-600 transition duration-1000"
+                                onclick="toggleSearch()" id="search-icon"></i>
+
+                            <!-- Dropdown -->
+                            <div id="search-dropdown"
+                                class="hidden absolute right-16 top-full mt-2 bg-[#009500] z-50 min-w-50 rounded-b-md shadow-lg underline hover:no-underline">
+                                <a href="./about.html"
+                                    class="block px-4 py-3 text-white text-sm border-b border-white/20 hover:bg-white/15 transition-colors">Accueil</a>
+                                <a href="#"
+                                    class="block px-4 py-3 text-white text-sm border-b border-white/20 hover:bg-white/15 transition-colors">À
+                                    propos</a>
+                                <a href="#"
+                                    class="block px-4 py-3 text-white text-sm border-b border-white/20 hover:bg-white/15 transition-colors">Produits
+                                    & services</a>
+                                <a href="#"
+                                    class="block px-4 py-3 text-white text-sm border-b border-white/20 hover:bg-white/15 transition-colors">Carrières</a>
+                                <a href="./actualiter.html"
+                                    class="block px-4 py-3 text-white text-sm border-b border-white/20 hover:bg-white/15 transition-colors">Actualités</a>
+                                <a href="./contact.html"
+                                    class="block px-4 py-3 text-white text-sm border-b border-white/20 hover:bg-white/15 transition-colors">Contacts</a>
+                                <a href="./documentation.html"
+                                    class="block px-4 py-3 text-white text-sm hover:bg-white/15 transition-colors underline hover:no-underline">Documentation</a>
+                            </div>
+                        </li>
+
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class=" mb-50">
+        <div class="">
+
+            <div class="particuliers h-90 w-full items-center flex pl-5">
+                <p class="text-white text-5xl font-bold">Particuliers</p>
+            </div>
+
+
+            <div class=" max-lg:mx-5 max-w-[1350px] mx-auto gap-5 mt-5 grid md:grid-cols-3 lg:grid-cols-3">
+
+
+                <!-- ************************1**************************** -->
+                <div class="group h-70 w-10/10">
+                    <div class="w-full h-full relative perspective-[1000px] transform-3d">
+                        <div
+                            class="w-full h-full absolute top-0 transition-transform duration-1000 ease-in-out backface-hidden  group-hover:-rotate-y-180">
+                            <img src="./assets/images/portrait-beautiful-young-african-successful-people-1.jpg.jpeg"
+                                alt="" class="w-full h-full relative z-40 object-cover">
+                            <div class="fixed bottom-1  p-3  z-50 w-full">
+                                <a href="#" class="text-2xl text-white font-bold">Pack Elite</a>
+                            </div>
+                        </div>
+                        <div
+                            class="w-full h-full absolute flex flex-col justify-center  items-center transition-transform duration-1000 ease-in-out backface-hidden bg-[#001051] rotate-y-180 group-hover:rotate-y-360 cursor-pointer p-5 gap-5">
+                            <a href="#" class="text-white text-center text-sm">Un service Premiun pour les top managers:
+                                <br>
+                                -Carte visa Goid, decouvert disponible <br>
+                                -AFG E-bank et SMS Banking pour gere vos comptes en <br>
+                                temps reel
+                                -Assurance pour une couverture optimale
+                            </a>
+
+                            <button type="button" class="text-white px-3 py-2 bg-green-500 rounded-xl text-sm">Demander
+                                a etre contacte(e)</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- ************************2**************************** -->
+
+
+                <div class="group h-70 w-10/10">
+                    <div class="w-full h-full relative perspective-[1000px] transform-3d">
+                        <div
+                            class="w-full h-full absolute top-0 transition-transform duration-1000 ease-in-out backface-hidden  group-hover:-rotate-y-180">
+                            <img src="./assets/images/african-business-male-people-shaking-hands-1-1.jpg.jpeg" alt=""
+                                class="w-full h-full relative z-40 object-cover">
+                            <div class="fixed bottom-1  p-3  z-50 w-full">
+                                <a href="#" class="text-2xl text-white font-bold">Pack Partenaire</a>
+                            </div>
+                        </div>
+                        <div
+                            class="w-full h-full absolute flex flex-col justify-center  items-center transition-transform duration-1000 ease-in-out backface-hidden bg-[#001051] rotate-y-180 group-hover:rotate-y-360 cursor-pointer p-5 gap-5">
+                            <a href="#" class="text-white text-center text-sm">Un service Premiun pour les top managers:
+                                <br>
+                                -Carte visa Goid, decouvert disponible <br>
+                                -AFG E-bank et SMS Banking pour gere vos comptes en <br>
+                                temps reel
+                                -Assurance pour une couverture optimale
+                            </a>
+
+                            <button type="button" class="text-white px-3 py-2 bg-green-500 rounded-xl text-sm">Demander
+                                a etre contacte(e)</button>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <!-- ************************3**************************** -->
+
+                <div class="group h-70 w-10/10">
+                    <div class="w-full h-full relative perspective-[1000px] transform-3d">
+                        <div
+                            class="w-full h-full absolute top-0 transition-transform duration-1000 ease-in-out backface-hidden  group-hover:-rotate-y-180">
+                            <img src="./assets/images/team-architects-1-scaled.jpg.jpeg" alt=""
+                                class="w-full h-full relative z-40 object-cover">
+                            <div class="fixed bottom-1  p-3  z-50 w-full">
+                                <a href="#" class="text-2xl text-white font-bold">Pack Easy</a>
+                            </div>
+                        </div>
+                        <div
+                            class="w-full h-full absolute flex flex-col justify-center  items-center transition-transform duration-1000 ease-in-out backface-hidden bg-[#001051] rotate-y-180 group-hover:rotate-y-360 cursor-pointer p-5 gap-5">
+                            <a href="#" class="text-white text-center text-sm">Un service Premiun pour les top managers:
+                                <br>
+                                -Carte visa Goid, decouvert disponible <br>
+                                -AFG E-bank et SMS Banking pour gere vos comptes en <br>
+                                temps reel
+                                -Assurance pour une couverture optimale
+                            </a>
+
+                            <button type="button" class="text-white px-3 py-2 bg-green-500 rounded-xl text-sm">Demander
+                                a etre contacte(e)</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ************************4**************************** -->
+
+                <div class="group h-70 w-10/10">
+                    <div class="w-full h-full relative perspective-[1000px] transform-3d">
+                        <div
+                            class="w-full h-full absolute top-0 transition-transform duration-1000 ease-in-out backface-hidden  group-hover:-rotate-y-180">
+                            <img src="./assets/images/portrait-elegant-professional-businessman-1.jpg.jpeg" alt=""
+                                class="w-full h-full relative z-40 object-cover">
+                            <div class="fixed bottom-1  p-3  z-50 w-full">
+                                <a href="#" class="text-2xl text-white font-bold">Pack Elite</a>
+                            </div>
+                        </div>
+                        <div
+                            class="w-full h-full absolute flex flex-col justify-center  items-center transition-transform duration-1000 ease-in-out backface-hidden bg-[#001051] rotate-y-180 group-hover:rotate-y-360 cursor-pointer p-5 gap-5">
+                            <a href="#" class="text-white text-center text-sm">Un service Premiun pour les top managers:
+                                <br>
+                                -Carte visa Goid, decouvert disponible <br>
+                                -AFG E-bank et SMS Banking pour gere vos comptes en <br>
+                                temps reel
+                                -Assurance pour une couverture optimale
+                            </a>
+
+                            <button type="button" class="text-white px-3 py-2 bg-green-500 rounded-xl text-sm">Demander
+                                a etre contacte(e)</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- ************************5**************************** -->
+
+
+                <div class="group h-70 w-10/10">
+                    <div class="w-full h-full relative perspective-[1000px] transform-3d">
+                        <div
+                            class="w-full h-full absolute top-0 transition-transform duration-1000 ease-in-out backface-hidden  group-hover:-rotate-y-180">
+                            <img src="./assets/images/portrait-senior-couple-love-showing-affection-1.jpg.jpeg" alt=""
+                                class="w-full h-full relative z-40 object-cover">
+                            <div class="fixed bottom-1  p-3  z-50 w-full">
+                                <a href="#" class="text-2xl text-white font-bold">Pack Retraite</a>
+                            </div>
+                        </div>
+                        <div
+                            class="w-full h-full absolute flex flex-col justify-center  items-center transition-transform duration-1000 ease-in-out backface-hidden bg-[#001051] rotate-y-180 group-hover:rotate-y-360 cursor-pointer p-5 gap-5">
+                            <a href="#" class="text-white text-center text-sm">Un service Premiun pour les top managers:
+                                <br>
+                                -Carte visa Goid, decouvert disponible <br>
+                                -AFG E-bank et SMS Banking pour gere vos comptes en <br>
+                                temps reel
+                                -Assurance pour une couverture optimale
+                            </a>
+
+                            <button type="button" class="text-white px-3 py-2 bg-green-500 rounded-xl text-sm">Demander
+                                a etre contacte(e)</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- ************************6**************************** -->
+
+
+                <div class="group h-70 w-10/10">
+                    <div class="w-full h-full relative perspective-[1000px] transform-3d">
+                        <div
+                            class="w-full h-full absolute top-0 transition-transform duration-1000 ease-in-out backface-hidden  group-hover:-rotate-y-180">
+                            <img src="./assets/images/graphic-designer-working-desk-1.jpg.jpeg" alt=""
+                                class="w-full h-full relative z-40 object-cover">
+                            <div class="fixed bottom-1  p-3  z-50 w-full">
+                                <a href="#" class="text-2xl text-white font-bold">Pack Fonctionnaire & Fonctionnaire
+                                    Plus</a>
+                            </div>
+                        </div>
+                        <div
+                            class="w-full h-full absolute flex flex-col justify-center  items-center transition-transform duration-1000 ease-in-out backface-hidden bg-[#001051] rotate-y-180 group-hover:rotate-y-360 cursor-pointer p-5 gap-5">
+                            <a href="#" class="text-white text-center text-sm">Un service Premiun pour les top managers:
+                                <br>
+                                -Carte visa Goid, decouvert disponible <br>
+                                -AFG E-bank et SMS Banking pour gere vos comptes en <br>
+                                temps reel
+                                -Assurance pour une couverture optimale
+                            </a>
+
+                            <button type="button" class="text-white px-3 py-2 bg-green-500 rounded-xl text-sm">Demander
+                                a etre contacte(e)</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ************************7**************************** -->
+
+
+                <div class="group h-70 w-10/10">
+                    <div class="w-full h-full relative perspective-[1000px] transform-3d">
+                        <div
+                            class="w-full h-full absolute top-0 transition-transform duration-1000 ease-in-out backface-hidden  group-hover:-rotate-y-180">
+                            <img src="./assets/images/dad-giving-coins-his-daughter-1.jpg.jpeg" alt=""
+                                class="w-full h-full relative z-40 object-cover">
+                            <div class="fixed bottom-1  p-3  z-50 w-full">
+                                <a href="#" class="text-2xl text-white font-bold">Pack Elite</a>
+                            </div>
+                        </div>
+                        <div
+                            class="w-full h-full absolute flex flex-col justify-center  items-center transition-transform duration-1000 ease-in-out backface-hidden bg-[#001051] rotate-y-180 group-hover:rotate-y-360 cursor-pointer p-5 gap-5">
+                            <a href="#" class="text-white text-center text-sm">Un service Premiun pour les top managers:
+                                <br>
+                                -Carte visa Goid, decouvert disponible <br>
+                                -AFG E-bank et SMS Banking pour gere vos comptes en <br>
+                                temps reel
+                                -Assurance pour une couverture optimale
+                            </a>
+
+                            <button type="button" class="text-white px-3 py-2 bg-green-500 rounded-xl text-sm">Demander
+                                a etre contacte(e)</button>
+                        </div>
+                    </div>
+                </div>
+
+
+
+            </div>
+        </div>
+
+
+        </div>
+    </section>
+
+    <!-- ****************footer************** -->
+
+
+    <footer class="bg-[#001051] relative z-10">
+        <div class="footer h-fit  pb-5">
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 pt-65 p-15 gap-5">
+                <div class="">
+                    <h2 class="text-3xl text-white ">Nous contacter</h2>
+                    <hr class="text-white w-15 py-3">
+                    <ul class="text-white">
+                        <li>Siège social: 1112 Boulevard de la Liberté - Akwa Douala, Cameroun</li>
+                        <li>Douala, Cameroun</li>
+                        <li> B.P: 2933</li>
+                        <li>Tél: (+237) 8086</li>
+                        <li>Tél: (+237) 8086 (WhatsApp)</li>
+
+                        <li>Email: customer.care@afgbank.cm</li>
+                    </ul>
+                </div>
+                <div class="">
+                    <h2 class="text-3xl text-white ">Produits & Services</h2>
+                    <hr class="text-white w-15  py-3">
+                    <ol class="text-white grid gap-3">
+                        <li class="hover:text-green-600 underline hover:no-underline"><a
+                                href="./particuliers.html">Particulier</a></li>
+                        <li class="hover:text-green-600 underline hover:no-underline"><a
+                                href="./entreprise.html">Entreprises</a></li>
+                        <li class="hover:text-green-600 underline hover:no-underline"><a
+                                href="./entreptise et institutionnel.html">Entreprises & Industialisation</a></li>
+                    </ol>
+                </div>
+                <div class="">
+                    <h2 class="text-3xl text-white "><a href="">Liens utiles</a></h2>
+                    <hr class="text-white w-15 py-3">
+                    <ol class="text-white grid gap-3">
+                        <li class="hover:text-green-600 underline hover:no-underline"><a href="">Devenir client</a></li>
+                        <li class="hover:text-green-600 underline hover:no-underline"><a href="./candidatu spontane.html">Candidature Spontaner
+                                pour devenir client</a></li>
+                    </ol>
+                </div>
+                <div class="">
+                    <h2 class="text-3xl text-white "><a href="">Nous suivre</a></h2>
+                    <hr class="text-white w-15 py-3">
+                    <div class="gap-2 flex underline cursor-pointer">
+                        <i class="fa-brands fa-tiktok  text-white text-2xl underline"></i>
+                        <i class="fa-brands fa-whatsapp text-white text-2xl underline"></i>
+                        <i class="fa-brands fa-youtube text-white text-2xl underline"></i>
+                        <i class="fa-brands fa-instagram text-white text-2xl underline"></i>
+                        <i class="fa-brands fa-twitter text-white text-2xl underline"></i>
+                        <i class="fa-brands fa-facebook text-white text-2xl underline"></i>
+                        <i class="fa-brands fa-linkedin text-white text-2xl underline"></i>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="w-9/10 m-auto text-white">
+            <div class="">
+                <p class="text-white text-center">Copyright © 2023 AFG Bank Cameroun. All rights reserved.</p>
+            </div>
+        </div>
+
+        <div
+            class="form lg:h-60 max-sm:w-9/10 h-fit w-9/10 p-5 Footer absolute z-20 -top-30 left-20 max-lg:left-10 max-sm:left-5 rounded-2xl grid justify-center items-center lg:grid-cols-2 gap-5 max-sm:-top-45 ">
+
+
+            <div class=" gap-3 lg:flex lg:items-center  md:flex max-md:grid ">
+                <div class=" max-sm:flex max-sm:justify-center md:flex md:items-center ">
+                    <i class="fa-regular fa-envelope text-white text-4xl "></i>
+                </div>
+                <div class="grid gap-2 md:gap-1">
+                    <p class="text-white max-lg:text-center   font-bold text-2xl">Inscrivez-vous a la newsletter !</p>
+                    <p class="text-white max-lg:text-center  text-xl">Vous acceptez de recevoir les communications de
+                        AFG Bank
+                        Cameroun</p>
+                </div>
+            </div>
+            <div class="grid gap-2 justify-center">
+                <input type="email" placeholder="Email" name="Email" id="Email"
+                    class="bg-white  rounded-4xl h-12  w-120 max-sm:w-70 outline-none placeholder:text-center text-center">
+                <button type="button"
+                    class="bg-red-500 hover:bg-[#001051] text-white rounded-4xl h-13 w-6/10 block justify-self-center  ">S'INSCRIRE</button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js"
+        integrity="sha512-6BTOlkauINO65nLhXhthZMtepgJSghyimIalb+crKRPhvhmsCdnIuGcVbR5/aQY2A+260iC1OPy1oCdB6pSSwQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</body>
+
+</html>

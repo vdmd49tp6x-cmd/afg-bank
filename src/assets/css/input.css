@@ -1,0 +1,164 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: Mark-Pro;
+  src: url(http://localhost/bacm/wp-content/themes/cdg/fonts/Mark-Pro.ttf);
+}
+
+@layer components {
+  .card1 {
+    background-image: url(../images/Particuliers3.jpg.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    transition: filter 0.5s ease-in-out;
+  }
+
+  .card1:hover {
+    filter: brightness(100%);
+  }
+
+  .card2 {
+    background-image: url(../images/PRO.jpg.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+  }
+
+  .image1 {
+    background-image: url(../images/ouvrir-un-compte.jpg.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    z-index: 30;
+    filter: brightness(90%);
+    cursor: pointer;
+    transition: filter 0.5s ease-in-out;
+  }
+
+  .image1:hover {
+    filter: brightness(100%);
+  }
+
+  .image2 {
+    background-image: url(../images/crc.jpg.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    z-index: 30;
+    filter: brightness(90%);
+    cursor: pointer;
+    transition: filter 0.5s ease-in-out;
+  }
+
+  .image2:hover {
+    filter: brightness(100%);
+  }
+
+  .image3 {
+    background-image: url(../images/Demander-credit.jpg.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    z-index: 30;
+    filter: brightness(90%);
+    cursor: pointer;
+    transition: filter 0.5s ease-in-out;
+  }
+
+  .image3:hover {
+    filter: brightness(100%);
+  }
+
+  .image4 {
+    background-image: url(../images/conditions.jpg.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    z-index: 30;
+    filter: brightness(90%);
+    cursor: pointer;
+    transition: filter 0.5s ease-in-out;
+  }
+
+  .image4:hover {
+    filter: brightness(100%);
+  }
+
+   .Documentation {
+        background-image: url(../images/bg-ban-20.jpg.jpeg);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        object-fit: cover;
+        width: 100%;
+
+    }
+
+    .activite {
+        background-image: url(../images/bg-ban-7.jpg.jpeg);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        object-fit: cover;
+        width: 100%;
+
+    }
+
+    .Entreprises_Institutionnels {
+        background-image: url(../images/ban-institutionnel.jpg.jpeg);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        object-fit: cover;
+    }
+
+    .Entreprises {
+        background-image: url(../images/ban-entreprises.jpg.jpeg);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        object-fit: cover;
+    }
+
+
+     .photo-2 {
+    background-image: url(../image/bg-ban-8.jpg.jpeg);
+  }
+
+   .photo-2 {
+    background-image: url(../image/bg-ban-8.jpg.jpeg);
+  }
+
+   .photo {
+    background-image: url(../image/bg-hist.jpg);
+  }
+
+  .particuliers {
+    background-image: url(../images/BG-Produits.jpg.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    object-fit: cover;
+    width: 100%;
+
+  }
+
+  .Footer{
+    background-image: url(../images/bg-nl.jpg\ copy.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    object-fit: cover;
+  }
+
+
+
+  .footer {
+    background-image: url(../images/map.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    object-fit: cover;
+  }
+}
